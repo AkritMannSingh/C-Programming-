@@ -4,13 +4,14 @@
 int sum(int, int);
 
 // Function Definition
-int sum(int x, int y){
+int sum(int x, int y)// x and y is parameters {
     printf("The sum is %d\n", x + y);
     return x + y;
 }
 
 int main()
 {
+    // a and b is arguments
     int a = 15;
     int b = 10;
 
